@@ -1,0 +1,3 @@
+Welcome to the lsa_hmm wiki!
+
+The program here tags the words in the article and segregates all sorts of word forms from it. It then takes each form and find the synonyms of that form. An Hidden Markov Model is being developed on the original article. Idea is to Combine synonyms into HMM that we have built. 
